@@ -1,0 +1,19 @@
+🚀 QUICK START - 30 secondes pour commencer
+═════════════════════════════════════════════
+
+1. INSTALLER
+   pip install requests beautifulsoup4 lxml
+
+2. TESTER UN EXERCICE
+   python exercice_1_books_complete.py
+
+3. VOIR LE RÉSULTAT
+   cat books_complete_*.json
+
+═════════════════════════════════════════════
+
+📖 Lire README.md pour plus de détails
+🎯 Lire EXEMPLES_UTILISATION.md pour des exemples
+📁 Lire INDEX.txt pour naviguer
+
+Bon scraping ! 🕷️

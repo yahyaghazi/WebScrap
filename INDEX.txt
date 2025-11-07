@@ -1,0 +1,213 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║          🎓 MASTER 1 - 2025 - ALGO LAB4                              ║
+║          📚 INTRODUCTION AU WEB SCRAPING                             ║
+║          🐍 BeautifulSoup 4 - 9 Exercices Complets                   ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+
+📖 DOCUMENTATION
+═════════════════
+
+📄 README.md
+   → Documentation principale avec toutes les instructions
+
+📄 STRUCTURE_DU_PROJET.txt  
+   → Vue d'ensemble de l'organisation des fichiers
+
+📄 EXEMPLES_UTILISATION.md
+   → Exemples détaillés d'exécution et sorties attendues
+
+📄 INDEX.txt
+   → Ce fichier (navigation rapide)
+
+
+🎯 EXERCICES PAR THÈME
+═══════════════════════
+
+🌐 SCRAPING DE BASE
+─────────────────────
+1️⃣  exercice_1_books_complete.py
+    → Extraction complète avec pagination
+    → Site: books.toscrape.com
+    → Niveau: ⭐ Débutant
+
+3️⃣  exercice_3_fake_jobs.py
+    → Filtres et détection de doublons
+    → Site: fake-jobs
+    → Niveau: ⭐ Débutant
+
+
+📊 ANALYSE DE DONNÉES
+─────────────────────
+2️⃣  exercice_2_quotes_graph.py
+    → Graphe de relations + cache
+    → Site: quotes.toscrape.com
+    → Niveau: ⭐⭐ Intermédiaire
+
+4️⃣  exercice_4_market_analysis.py
+    → Analyses statistiques avancées
+    → Site: books.toscrape.com
+    → Niveau: ⭐⭐ Intermédiaire
+
+5️⃣  exercice_5_category_navigation.py
+    → Navigation hiérarchique
+    → Site: books.toscrape.com
+    → Niveau: ⭐⭐ Intermédiaire
+
+
+🔧 QUALITÉ & ROBUSTESSE
+────────────────────────
+6️⃣  exercice_6_resilient_scraper.py
+    → Retry, logging, checkpoints
+    → Site: books.toscrape.com
+    → Niveau: ⭐⭐⭐ Avancé
+
+7️⃣  exercice_7_data_cleaning.py
+    → Pipeline de nettoyage de données
+    → Site: books.toscrape.com
+    → Niveau: ⭐⭐ Intermédiaire
+
+
+⚡ OPTIMISATION & AVANCÉ
+─────────────────────────
+8️⃣  exercice_8_multi_sources.py
+    → Multi-threading, agrégation
+    → Sites: books + quotes + jobs
+    → Niveau: ⭐⭐⭐ Avancé
+
+9️⃣  exercice_9_authentication.py
+    → Session, cookies, CSRF tokens
+    → Site: quotes.toscrape.com/login
+    → Niveau: ⭐⭐⭐ Avancé
+
+
+⚙️  SCRIPTS UTILITAIRES
+════════════════════════
+
+🚀 LANCER_TOUS_LES_EXERCICES.sh
+   → Exécute tous les exercices en séquence
+   → Utile pour tester l'installation
+   
+   Usage:
+   $ bash LANCER_TOUS_LES_EXERCICES.sh
+
+
+🎯 PARCOURS PÉDAGOGIQUE RECOMMANDÉ
+═══════════════════════════════════
+
+SEMAINE 1 - Bases du scraping
+┌────────────────────────────────┐
+│ 1. Exercice 1 (Extraction)     │
+│ 2. Exercice 3 (Filtres)        │
+│ 3. Exercice 4 (Analyses)       │
+└────────────────────────────────┘
+
+SEMAINE 2 - Techniques avancées
+┌────────────────────────────────┐
+│ 4. Exercice 2 (Graphes)        │
+│ 5. Exercice 5 (Navigation)     │
+│ 6. Exercice 7 (Cleaning)       │
+└────────────────────────────────┘
+
+SEMAINE 3 - Optimisation & production
+┌────────────────────────────────┐
+│ 7. Exercice 6 (Résilience)     │
+│ 8. Exercice 8 (Multi-sources)  │
+│ 9. Exercice 9 (Auth)           │
+└────────────────────────────────┘
+
+
+💻 COMMANDES RAPIDES
+═════════════════════
+
+# Installation
+pip install requests beautifulsoup4 lxml
+
+# Tester un exercice
+python exercice_1_books_complete.py
+
+# Tout exécuter
+bash LANCER_TOUS_LES_EXERCICES.sh
+
+# Voir les résultats
+ls -lh *.json *.csv *.graphml
+
+
+📊 FORMATS DE SORTIE
+═════════════════════
+
+JSON     → Exercices 1, 2, 4, 5, 6, 7, 8, 9
+CSV      → Exercice 3
+GraphML  → Exercice 2
+LOG      → Exercice 6
+
+
+🎓 COMPÉTENCES DÉVELOPPÉES
+═══════════════════════════
+
+✅ Parsing HTML avec BeautifulSoup
+✅ Requêtes HTTP avec requests
+✅ Gestion d'erreurs et exceptions
+✅ Pagination automatique
+✅ Retry et timeouts
+✅ Système de cache
+✅ Authentification web
+✅ Multi-threading
+✅ Data cleaning
+✅ Analyses statistiques
+✅ Export multi-formats
+✅ Logging professionnel
+✅ Checkpoints et reprise
+
+
+⚠️  ÉTHIQUE & BONNES PRATIQUES
+═══════════════════════════════
+
+1. 🤖 Respecter robots.txt
+2. ⏱️  Délais entre requêtes (0.5-2s)
+3. 🎯 Limiter la portée en test
+4. 📝 Logger les opérations
+5. 💾 Sauvegardes régulières
+6. 🔒 Respect des CGU
+7. 🌐 Ne pas surcharger les serveurs
+
+
+🆘 EN CAS DE PROBLÈME
+══════════════════════
+
+Erreur d'import ?
+→ Vérifier l'installation : pip list | grep beautifulsoup
+
+Timeout ?
+→ Augmenter les délais dans le code
+
+Blocage IP ?
+→ L'exercice 6 détecte et gère ça automatiquement
+
+Interruption ?
+→ L'exercice 6 reprend où il s'est arrêté
+
+
+📚 RESSOURCES COMPLÉMENTAIRES
+═══════════════════════════════
+
+BeautifulSoup Docs:
+https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+
+Requests Docs:
+https://requests.readthedocs.io/
+
+Sites de pratique:
+• https://books.toscrape.com/
+• http://quotes.toscrape.com/
+• https://realpython.github.io/fake-jobs/
+
+
+═══════════════════════════════════════════════════════════════════════
+
+           🎯 Prêt à maîtriser le web scraping ?
+               Commencez par README.md !
+
+═══════════════════════════════════════════════════════════════════════

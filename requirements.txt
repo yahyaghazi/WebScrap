@@ -1,0 +1,46 @@
+# Requirements pour les 9 exercices de Web Scraping
+# Master 1 - 2025 - Algo Lab4
+# Installation: pip install -r requirements.txt
+
+# ============================================
+# DÉPENDANCES PRINCIPALES
+# ============================================
+
+# Librairie de requêtes HTTP
+requests>=2.31.0
+
+# Parser HTML/XML
+beautifulsoup4>=4.12.0
+
+# Parser HTML rapide (optionnel mais recommandé)
+lxml>=4.9.0
+
+# ============================================
+# DÉPENDANCES OPTIONNELLES
+# ============================================
+
+# Pour l'analyse de données (exercice 4, 5, 7)
+pandas>=2.0.0
+
+# Pour les visualisations (si vous voulez créer des graphiques)
+matplotlib>=3.7.0
+
+# Pour les statistiques avancées
+numpy>=1.24.0
+
+# ============================================
+# NOTES D'INSTALLATION
+# ============================================
+
+# Installation minimale (suffisante pour tous les exercices):
+# pip install requests beautifulsoup4 lxml
+
+# Installation complète (avec outils d'analyse):
+# pip install -r requirements.txt
+
+# ============================================
+# VERSIONS PYTHON SUPPORTÉES
+# ============================================
+
+# Python >= 3.8
+# Testé avec Python 3.9, 3.10, 3.11, 3.12

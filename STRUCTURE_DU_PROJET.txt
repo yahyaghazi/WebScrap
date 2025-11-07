@@ -1,0 +1,154 @@
+╔════════════════════════════════════════════════════════════════╗
+║     9 EXERCICES DE WEB SCRAPING - BEAUTIFULSOUP 4             ║
+║                  Master 1 - 2025 - Algo Lab4                   ║
+╚════════════════════════════════════════════════════════════════╝
+
+📁 STRUCTURE DU PROJET
+═══════════════════════
+
+📄 README.md
+   └─ Documentation complète avec instructions d'installation et d'exécution
+
+🚀 LANCER_TOUS_LES_EXERCICES.sh
+   └─ Script bash pour exécuter tous les exercices d'un coup
+
+📝 EXERCICES (9 fichiers Python)
+═══════════════════════════════════
+
+1️⃣  exercice_1_books_complete.py
+    📚 Books to Scrape - Extraction complète
+    ├─ Pagination automatique
+    ├─ Extraction détaillée (titre, prix, note, stock, image)
+    └─ Output: books_complete_TIMESTAMP.json
+
+2️⃣  exercice_2_quotes_graph.py
+    💬 Quotes to Scrape - Graphe de données
+    ├─ Citations + métadonnées auteurs
+    ├─ Système de cache
+    ├─ Relations Citation→Auteur→Tags
+    └─ Output: quotes_graph_TIMESTAMP.json + .graphml
+
+3️⃣  exercice_3_fake_jobs.py
+    💼 Fake Jobs - Filtres avancés
+    ├─ Filtrage par mot-clé ("Python")
+    ├─ Détection de doublons
+    ├─ Statistiques par ville/type
+    └─ Output: jobs_python_TIMESTAMP.csv
+
+4️⃣  exercice_4_market_analysis.py
+    📊 Analyse de marché livresque
+    ├─ Prix moyen par note
+    ├─ Corrélation prix/note
+    ├─ Analyse des stocks
+    └─ Output: market_analysis_TIMESTAMP.json
+
+5️⃣  exercice_5_category_navigation.py
+    🗂️  Navigation catégorielle avancée
+    ├─ Cartographie complète des catégories
+    ├─ Statistiques par catégorie
+    ├─ Classements multiples
+    └─ Output: categories_TIMESTAMP.json
+
+6️⃣  exercice_6_resilient_scraper.py
+    🛡️  Scraper résilient
+    ├─ Retry intelligent
+    ├─ Timeouts adaptatifs
+    ├─ Checkpoints auto
+    ├─ Logging détaillé
+    └─ Output: books_resilient_TIMESTAMP.json + scraper.log
+
+7️⃣  exercice_7_data_cleaning.py
+    🧹 Pipeline de data cleaning
+    ├─ Nettoyage et standardisation
+    ├─ Détection d'anomalies
+    ├─ Imputation des valeurs manquantes
+    ├─ Rapport de qualité
+    └─ Output: books_cleaned_TIMESTAMP.json + quality_report.json
+
+8️⃣  exercice_8_multi_sources.py
+    🌐 Scraping multi-sources
+    ├─ Books + Quotes + Jobs en parallèle
+    ├─ Comparaison séquentiel vs parallèle
+    ├─ Agrégation des données
+    └─ Output: multi_source_TIMESTAMP.json
+
+9️⃣  exercice_9_authentication.py
+    🔐 Authentification et sessions
+    ├─ Login/logout automatique
+    ├─ Gestion tokens CSRF
+    ├─ Maintien de session
+    ├─ Gestion des cookies
+    └─ Output: session_data_TIMESTAMP.json
+
+
+🎯 NIVEAUX DE DIFFICULTÉ
+════════════════════════
+
+⭐     Basique        : Exercices 1, 3
+⭐⭐   Intermédiaire  : Exercices 2, 4, 5, 7
+⭐⭐⭐ Avancé         : Exercices 6, 8, 9
+
+
+⚡ DÉMARRAGE RAPIDE
+═══════════════════
+
+1. Installer les dépendances:
+   $ pip install requests beautifulsoup4 lxml
+
+2. Exécuter un exercice:
+   $ python exercice_1_books_complete.py
+
+3. Exécuter tous les exercices:
+   $ bash LANCER_TOUS_LES_EXERCICES.sh
+
+
+📊 TYPES DE FICHIERS GÉNÉRÉS
+═════════════════════════════
+
+JSON    : Exercices 1, 2, 4, 5, 6, 7, 8, 9
+CSV     : Exercice 3
+GraphML : Exercice 2
+LOG     : Exercice 6
+
+
+🔧 FONCTIONNALITÉS CLÉS
+════════════════════════
+
+✅ Pagination automatique
+✅ Gestion d'erreurs robuste
+✅ Retry intelligent
+✅ Timeouts adaptatifs
+✅ Checkpoints et reprise
+✅ Logging détaillé
+✅ Détection de doublons
+✅ Système de cache
+✅ Authentification
+✅ Multi-threading
+✅ Data cleaning
+✅ Analyses statistiques
+✅ Export multiples formats
+
+
+⚠️  BONNES PRATIQUES
+═══════════════════════
+
+1. Respecter robots.txt
+2. Délais entre requêtes (0.5-2s)
+3. Limiter le nombre de pages en test
+4. Vérifier les logs en cas d'erreur
+5. Utiliser les checkpoints
+6. Ne pas abuser des sites cibles
+
+
+📧 SUPPORT
+══════════
+
+Pour toute question sur ces exercices, référez-vous au:
+- README.md pour la documentation complète
+- Commentaires dans chaque fichier Python
+- Logs générés par les scripts
+
+
+═══════════════════════════════════════════════════════════════
+         Bon courage avec vos exercices de web scraping ! 🚀
+═══════════════════════════════════════════════════════════════
